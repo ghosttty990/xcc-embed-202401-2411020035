@@ -1,0 +1,43 @@
+# ========== STM32CubeMX 临时文件 ==========
+*.ioc.bak
+*.ioc~
+.MX/
+mxbackup/
+
+# ========== Keil MDK-ARM ==========
+*.uvgui*
+*.uvguix*
+*.axf
+*.o
+*.d
+*.crf
+*.dep
+*.tra
+*.lnp
+*.lst
+*.htm
+*.map
+Debug/
+build/
+# RTE/ 内有 Keil 编译必需的 RTE_Components.h，保留提交，故不忽略
+
+# ========== 固件产物（老师要求不上传 hex/elf） ==========
+*.hex
+*.elf
+*.bin
+
+# ========== STM32CubeIDE ==========
+*/Debug/
+*/Release/
+.metadata/
+.settings/
+# .cproject / .project 是实验一、二 CubeIDE 的工程文件，必须保留
+
+# 【按需选择】调试配置 *.launch
+# *.launch
+
+# ========== 通用杂项 ==========
+*.log
+*.swp
+*~
+.DS_Store
